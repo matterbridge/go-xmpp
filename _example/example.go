@@ -9,7 +9,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/xmppo/go-xmpp"
+	"github.com/matterbridge/go-xmpp"
 )
 
 var (

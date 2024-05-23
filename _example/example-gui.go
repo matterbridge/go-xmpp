@@ -6,8 +6,8 @@ import (
 	"os"
 	"strings"
 
+	"github.com/matterbridge/go-xmpp"
 	"github.com/mattn/go-gtk/gtk"
-	"github.com/xmppo/go-xmpp"
 )
 
 func main() {
